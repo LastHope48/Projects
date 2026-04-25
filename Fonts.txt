@@ -1,0 +1,3 @@
+Timesnewroman: İyi, normal yazı için uygun.
+impact: İyi, başlıklar için uygun.
+arial: Orta, güzel duruyor ama çok ince.
